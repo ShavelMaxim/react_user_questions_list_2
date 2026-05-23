@@ -1,0 +1,72 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.searchBlock,
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.searchLabel,
+.sectionTitle {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+.searchInput {
+  width: 100%;
+  border: 1px solid rgba(186, 186, 186, 0.45);
+  border-radius: var(--radius-button);
+  background: var(--color-bg);
+  padding: 12px 14px;
+  font-size: 0.9375rem;
+  color: var(--color-text-main);
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-description);
+}
+
+.searchInput:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.chip {
+  padding: 10px 14px;
+  border-radius: var(--radius-button);
+  border: 1px solid rgba(186, 186, 186, 0.55);
+  background: var(--color-bg);
+  color: var(--color-text-main);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.chip:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.chipActive {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.resetButton {
+  align-self: flex-start;
+  color: var(--color-primary);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}

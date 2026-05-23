@@ -1,0 +1,101 @@
+.footerWrapper {
+  background-color: var(--color-bg-footer);
+  border-top: 1px solid var(--color-border);
+  width: 100%;
+  margin-top: auto;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  /* Профессиональный хардкод: прижимает футер к низу страницы */
+}
+
+.footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-40) var(--space-24) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.footerTitle {
+  font-weight: 700;
+  font-size: 1.5rem;
+  /* 24px */
+  color: var(--color-primary);
+}
+
+.footerDescription {
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--color-secondary);
+  max-width: 400px;
+}
+
+.footerInfo {
+
+  font-weight: 400;
+  font-size: 0.75rem;
+  /* 14px */
+  color: var(--color-text-description);
+  line-height: 1.6;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+  padding-top: var(--space-20);
+  border-top: 1px solid var(--color-line-footer);
+}
+
+.footerCoperation {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-10);
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--color-text-description);
+}
+
+.footerCoperation div {
+  display: flex;
+  gap: var(--space-8);
+}
+
+.socialsLinks {
+  display: flex;
+  gap: var(--space-20);
+  flex-wrap: wrap;
+}
+
+.socialsLinks span {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--color-text-main);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.socialsLinks span:hover {
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   АДАПТИВНОСТЬ ДЛЯ СМАРТФОНОВ
+   ========================================================================== */
+@media (max-width: 767px) {
+  .footerCoperation {
+    flex-direction: column;
+    gap: var(--space-10);
+  }
+
+  .footerCoperation div {
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .socialsLinks {
+    gap: var(--space-10) var(--space-20);
+  }
+}

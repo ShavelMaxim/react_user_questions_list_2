@@ -1,0 +1,7 @@
+.notFound {
+  color: var(--color-error);
+  padding: 40px 24px;
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+}

@@ -1,0 +1,80 @@
+:root {
+  --color-primary: #6A0BFF;
+  --color-primary-hover: #8333FF;
+  --color-secondary: #FFFFFF;
+  --color-bg-main: #F4F4F4;
+  --color-bg: #FFFFFF;
+  --color-bg-footer: #18003E;
+  --color-line-footer: #E6E6E61A;
+  --color-text: #141414;
+  --color-text-main: #191919;
+  --color-text-description: #757575;
+  --color-border: #BABABA;
+  --color-bg-secondary: #EDF7EF;
+  --color-bg-secondary-hover: #D1E7D1;
+  --color-text-secondary: #008616;
+  --color-error: #EF4444;
+  --shadow-sm: 0px 4px 10px 0px rgba(106, 99, 118, 0.1);
+  --shadow-md: 0 8px 24px rgba(20, 20, 20, 0.08);
+  --shadow-lg: -8px 0 32px rgba(19, 19, 19, 0.12);
+  --font-family: "Manrope", sans-serif;
+  --radius-button: 12px;
+  --radius-card: 24px;
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-10: 0.625rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-20: 1.25rem;
+  --space-24: 1.5rem;
+  --space-40: 2.5rem;
+  --space-80: 5rem;
+  --space-140: 8.75rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}

@@ -1,0 +1,129 @@
+.collectionCard {
+  background-color: var(--color-bg);
+  border: 1px solid rgba(186, 186, 186, 0.3);
+  border-radius: var(--radius-card);
+  padding: var(--space-20);
+  display: flex;
+  gap: var(--space-24);
+  width: 100%;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+  align-items: stretch;
+  text-align: left;
+}
+
+.collectionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.collectionIcon {
+  width: 140px;
+  min-width: 140px;
+  height: 140px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #00C6FF 0%, #0072FF 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--color-secondary);
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.iconPlaceholder {
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+  flex-grow: 1;
+}
+
+.specializationNav {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.specializationLink {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.infoQuestion {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  line-height: 1.4;
+  margin: 2px 0;
+}
+
+.infoLinks {
+  display: flex;
+  gap: var(--space-20);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.infoLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9375rem;
+  color: var(--color-text-description);
+  font-weight: 400;
+}
+
+.metaIcon {
+  font-size: 1.125rem;
+}
+
+.metaValueAccent {
+  color: var(--color-primary);
+}
+
+.profileLinks {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.profileLink {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--color-text-description);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+@media (max-width: 576px) {
+  .collectionCard {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-16);
+    padding: var(--space-16);
+  }
+
+  .collectionIcon {
+    width: 100%;
+    height: 160px;
+  }
+}
